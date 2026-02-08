@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Library Desk Agent</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <h1>Library Desk Agent</h1>
+        <p class="muted">Local chat + sessions</p>
+      </div>
+
+      <div class="controls">
+        <button id="newSessionBtn">+ New session</button>
+        <button id="refreshBtn" class="secondary">Refresh</button>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Sessions</div>
+        <div id="sessionsList" class="sessions"></div>
+      </div>
+
+      <div class="footer muted">
+        Tip: Start chat, then reload sessions.
+      </div>
+    </aside>
+
+    <main class="chat">
+      <header class="chat-header">
+        <div>
+          <div class="label">Current session</div>
+          <div id="currentSession" class="session-id">None</div>
+        </div>
+        <div class="right">
+          <button id="loadBtn" class="secondary">Load messages</button>
+        </div>
+      </header>
+
+      <section id="chatLog" class="chat-log"></section>
+
+      <form id="chatForm" class="chat-input">
+        <input id="msgInput" type="text" placeholder="Type your message..." autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

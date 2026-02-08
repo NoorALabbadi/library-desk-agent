@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pytest
+
+langchain
+langchain-community
+
+google-generativeai
+langchain-google-genai
